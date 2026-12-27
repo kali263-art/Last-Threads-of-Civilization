@@ -22,7 +22,7 @@ in a dystopian world ran by robots.
 
 * Minor enemies (phones, DS's, Controllers) that also chase the player
 
-* RGB based level system
+* RGB based level system, parallax background, basic in-game physics, enemy AI
 
 
 # CODE DEVELOPER
