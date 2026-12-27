@@ -43,3 +43,12 @@ Kalia Woods, Ka'ena TJ Santiago
 Kalia Woods
 
 <br>
+
+## CHARACTER DESIGNERS
+Kalia Woods, Ka'ena TJ Santiago
+
+<br>
+
+## MUSIC
+JKYO/JETT
+
