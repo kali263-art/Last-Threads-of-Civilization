@@ -1,6 +1,6 @@
 
 ## DESCRIPTION
-The Last Threads Of Civilization is a 2D platformer game where yarn people, hunted for there threads, live
+The Last Threads Of Civilization is a 2D platformer game where yarn people, hunted for their threads, live
 in a dystopian world ran by robots. 
 
 <br>
