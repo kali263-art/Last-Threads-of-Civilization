@@ -5,8 +5,7 @@ in a dystopian world ran by robots.
 
 
 # HOW TO RUN
-
-1. Install Java
+1. Install Java 8 or newer
 
 2. Download the game .jar file
 
