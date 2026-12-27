@@ -1,10 +1,11 @@
 
-# DESCRIPTION
+## DESCRIPTION
 The Last Threads Of Civilization Game is a 2D platformer game that features people made out of yarn
 in a dystopian world ran by robots. 
 
+<br>
 
-# HOW TO RUN
+## HOW TO RUN
 1. Install Java 8 or newer
 
 2. Download the game .jar file
@@ -14,8 +15,10 @@ in a dystopian world ran by robots.
 * If the game doesn’t open, right-click the file and select
   “Open with → Java (TM) Platform SE binary”
 
+<br>
 
-# FEATURES
+
+## FEATURES
 * A player that can move using A (left) , D (right), and space (jump) and attack by clicking
 
 * A large Spider-like robot enemy that chases the player through the level
@@ -24,18 +27,28 @@ in a dystopian world ran by robots.
 
 * RGB based level system, parallax background, basic in-game physics, enemy AI
 
+<br>
 
-# CODE DEVELOPER
+
+## CODE DEVELOPER
 Kalia Woods
 
-# STORYLINE AUTHORS
+<br>
+
+## STORYLINE AUTHORS
 Kalia Woods, Ka'ena TJ Santiago
 
-# SPRITE ANIMATOR
+<br>
+
+## SPRITE ANIMATOR
 Kalia Woods
 
-# CHARACTER DESIGNERS
+<br>
+
+## CHARACTER DESIGNERS
 Kalia Woods, Ka'ena TJ Santiago
 
-# MUSIC
+<br>
+
+## MUSIC
 JKYO/JETT
