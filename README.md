@@ -1,5 +1,5 @@
 ## DESCRIPTION
-The Last Threads Of Civilization is a 2D platformer game where main character Jute, hunted for his threads of creativity, lives in a dystopian world ran by robots. 
+The Last Threads of Civilization is a 2D platformer game where main character Jute, hunted for his threads of creativity, lives in a dystopian world run by robots. 
 
 <br>
 
