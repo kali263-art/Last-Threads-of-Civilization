@@ -1,9 +1,14 @@
+
 ## DESCRIPTION
+
 The Last Threads of Civilization is a 2D platformer game where main character Jute, hunted for his threads of creativity, lives in a dystopian world run by robots. 
 
 <br>
 
 ## HOW TO RUN
+
+Watch Gameplay Demo on Youtube: https://www.youtube.com/watch?v=laiCoTFsWmg
+
 1. Install Java 8 or newer
 
 2. Download the game .jar file
